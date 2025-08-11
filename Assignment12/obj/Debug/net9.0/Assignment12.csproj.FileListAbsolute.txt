@@ -1,0 +1,14 @@
+/Users/mohamedfaisal/Documents/RiderProjects/Assignment12/Assignment12/bin/Debug/net9.0/Assignment12
+/Users/mohamedfaisal/Documents/RiderProjects/Assignment12/Assignment12/bin/Debug/net9.0/Assignment12.deps.json
+/Users/mohamedfaisal/Documents/RiderProjects/Assignment12/Assignment12/bin/Debug/net9.0/Assignment12.runtimeconfig.json
+/Users/mohamedfaisal/Documents/RiderProjects/Assignment12/Assignment12/bin/Debug/net9.0/Assignment12.dll
+/Users/mohamedfaisal/Documents/RiderProjects/Assignment12/Assignment12/bin/Debug/net9.0/Assignment12.pdb
+/Users/mohamedfaisal/Documents/RiderProjects/Assignment12/Assignment12/obj/Debug/net9.0/Assignment12.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mohamedfaisal/Documents/RiderProjects/Assignment12/Assignment12/obj/Debug/net9.0/Assignment12.AssemblyInfoInputs.cache
+/Users/mohamedfaisal/Documents/RiderProjects/Assignment12/Assignment12/obj/Debug/net9.0/Assignment12.AssemblyInfo.cs
+/Users/mohamedfaisal/Documents/RiderProjects/Assignment12/Assignment12/obj/Debug/net9.0/Assignment12.csproj.CoreCompileInputs.cache
+/Users/mohamedfaisal/Documents/RiderProjects/Assignment12/Assignment12/obj/Debug/net9.0/Assignment12.dll
+/Users/mohamedfaisal/Documents/RiderProjects/Assignment12/Assignment12/obj/Debug/net9.0/refint/Assignment12.dll
+/Users/mohamedfaisal/Documents/RiderProjects/Assignment12/Assignment12/obj/Debug/net9.0/Assignment12.pdb
+/Users/mohamedfaisal/Documents/RiderProjects/Assignment12/Assignment12/obj/Debug/net9.0/Assignment12.genruntimeconfig.cache
+/Users/mohamedfaisal/Documents/RiderProjects/Assignment12/Assignment12/obj/Debug/net9.0/ref/Assignment12.dll
